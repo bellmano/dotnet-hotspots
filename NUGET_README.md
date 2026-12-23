@@ -96,8 +96,3 @@ By default, non-code files are filtered out so the results focus on what matters
 ## :mega: Issues or Suggestions
 
 Please [create an issue on GitHub](https://github.com/bellmano/dotnet-hotspots/issues) or visit the [repository](https://github.com/bellmano/dotnet-hotspots) for more information.
-
-## :coffee: Buy me a coffee
-Donations are welcome to appreciate my work and to keep this project alive, but isn't required at all.
-
-https://ko-fi.com/bellmano
